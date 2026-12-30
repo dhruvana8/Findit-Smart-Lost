@@ -1,0 +1,6 @@
+_pycache_/
+*.pyc
+venv/
+.env
+findit.db
+.DS_Store
